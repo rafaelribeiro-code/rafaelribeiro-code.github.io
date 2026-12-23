@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rafael Ribeiro | Web developer in progress</title>
+<meta name="claude:search" content="A retro video game style portfolio for a beginner web developer. Visitors press start, then read the profile, skills, projects and contact windows. Dark purple screen with pixel headings.">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1c1238;--panel:#2b1d55;--ink:#f4efff;--gold:#ffcc33;--cyan:#4fe0e8;--edge:#08040f;color-scheme:dark;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg) linear-gradient(transparent 96%,#ffffff10 96%) 0 0/100% 28px;color:var(--ink);font:17px/1.6 "Space Grotesk",sans-serif}
+h1,h2,nav a,button{font-family:"Press Start 2P",monospace}
+main{max-width:760px;margin:auto;padding:28px 16px 100px}
+section{background:var(--panel);border:4px solid var(--edge);box-shadow:8px 8px 0 var(--edge);margin-bottom:40px;scroll-margin-top:16px}
+h2{margin:0;padding:12px 16px;background:var(--cyan);color:var(--edge);font-size:13px}
+section>div{padding:20px}
+h1{font-size:clamp(20px,5.5vw,34px);line-height:1.6;color:var(--gold);min-height:3.2em;margin:40px 0 8px}
+button,.btn{display:inline-block;border:4px solid var(--edge);background:var(--gold);color:var(--edge);padding:12px 18px;font-size:12px;cursor:pointer;text-decoration:none;box-shadow:4px 4px 0 var(--edge)}
+.btn{font-weight:600;font-size:16px}
+button:active,.btn:active{transform:translate(4px,4px);box-shadow:none}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+header{margin-bottom:56px}
+ul{margin:0;padding-left:20px}
+.bar{height:14px;border:3px solid var(--edge);background:var(--bg);margin:4px 0 16px}
+.bar i{display:block;height:100%;background:var(--gold)}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:20px;flex-wrap:wrap;background:var(--edge);padding:14px 8px calc(14px + env(safe-area-inset-bottom,0px))}
+nav a{color:var(--ink);font-size:10px;text-decoration:none}
+nav a:hover{color:var(--gold)}
+#boot{position:fixed;inset:0;z-index:9;background:var(--edge);display:grid;place-content:center;gap:16px;text-align:center;font:12px 'Press Start 2P',monospace;color:var(--cyan);animation:out .4s 1.8s forwards}
+#boot i{display:block;width:240px;height:20px;border:3px solid var(--ink);background:linear-gradient(var(--gold),var(--gold)) 0/0 100% no-repeat;animation:load 1.6s steps(12) forwards}
+@keyframes load{to{background-size:100% 100%}}
+@keyframes out{to{opacity:0;visibility:hidden}}
+.scene{position:relative;height:230px;overflow:hidden;border:4px solid var(--edge);box-shadow:8px 8px 0 var(--edge);background:radial-gradient(#fff 1px,transparent 2px) 0 0/47px 41px,linear-gradient(#120a2e,#5a2a7a 68%,#e0608a)}
+.ground{position:absolute;left:0;right:0;bottom:0;height:60px;border-top:4px solid var(--cyan);background:var(--edge) repeating-linear-gradient(90deg,#4fe0e855 0 4px,transparent 4px 40px);animation:run 1s linear infinite}
+@keyframes run{to{background-position:-40px 0}}
+.hero{position:absolute;left:12%;bottom:58px;width:88px;animation:hop .6s steps(2) infinite alternate}
+@keyframes hop{to{transform:translateY(-8px)}}
+.coin{position:absolute;width:22px;height:30px;background:var(--gold);border:4px solid var(--edge);animation:hop .8s steps(3) infinite alternate}
+h2{display:flex;justify-content:space-between;align-items:center;gap:8px;line-height:1.6}
+h2 button{font-size:10px;padding:4px 8px;box-shadow:none}
+section.closed>div{display:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#boot{display:none}.ground,.hero,.coin{animation:none}}
+</style>
+</head>
+<body>
+<div id="boot" aria-hidden="true">LOADING RAFAEL.EXE<i></i></div>
+<main>
+<header>
+<div class="scene" aria-hidden="true">
+<span class="coin" style="left:48%;top:40px"></span><span class="coin" style="left:66%;top:70px"></span><span class="coin" style="left:84%;top:35px"></span>
+<div class="ground"></div>
+<svg class="hero" viewBox="0 0 8 10" shape-rendering="crispEdges"><path fill="#08040f" d="M2 0h4v1h1v2H1V1h1z"/><path fill="#d99a6c" d="M2 2h4v3H2z"/><path fill="#08040f" d="M3 3h1v1H3zM5 3h1v1H5z"/><path fill="#4fe0e8" d="M1 5h6v3H1z"/><path fill="#ffcc33" d="M2 8h1v2H2zM5 8h1v2H5z"/></svg>
+</div>
+<h1 id="title" aria-label="I fix small website problems.">I fix small website problems.</h1>
+<p>Hi, I’m Rafael, a beginner web developer from Brazil. I work on HTML and CSS: layout, text, colors and mobile adjustments.</p>
+<button type="button" id="start">PRESS START</button>
+</header>
+<section id="about"><h2>Player profile</h2><div>
+<p>I finished high school in Brazil and I’m learning web development by practicing. I use AI tools to support my work, and I test everything before delivering.</p>
+</div></section>
+<section id="skills"><h2>Skills I’m leveling up</h2><div>
+HTML<div class="bar"><i style="width:45%"></i></div>
+CSS<div class="bar"><i style="width:35%"></i></div>
+JavaScript<div class="bar"><i style="width:15%"></i></div>
+</div></section>
+<section id="work"><h2>Practice projects</h2><div>
+<ul><li>This portfolio, built with AI assistance</li><li>Next practice page: coming soon</li></ul>
+</div></section>
+<section id="contact"><h2>Contact</h2><div>
+<p>Have a small fix in mind? Tell me about it.</p>
+<a class="btn" href="mailto:seuemail@exemplo.com">Email me</a>
+</div></section>
+</main>
+<nav aria-label="Menu"><a href="#about">PROFILE</a><a href="#skills">SKILLS</a><a href="#work">PROJECTS</a><a href="#contact">CONTACT</a></nav>
+<script>
+const title=document.getElementById('title'),text=title.textContent;
+function type(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  clearInterval(type.t);let i=0;title.textContent='';
+  type.t=setInterval(()=>{title.textContent=text.slice(0,++i);if(i>=text.length)clearInterval(type.t)},60);
+}
+setTimeout(type,1800);
+document.querySelectorAll('h2').forEach(h=>{
+  const b=document.createElement('button');b.type='button';b.textContent='_';
+  b.setAttribute('aria-label','Minimize or open '+h.textContent);
+  b.onclick=()=>{b.textContent=h.parentElement.classList.toggle('closed')?'+':'_'};
+  h.append(b);
+});
+document.getElementById('start').addEventListener('click',()=>document.getElementById('about').scrollIntoView());
+</script>
+</body>
+</html>
